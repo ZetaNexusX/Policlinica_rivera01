@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Policlínica Rivera - Centro Médico Integral | Cochabamba</title>
+  <link rel="stylesheet" href="publico.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div id="vista-publica" class="pub-pagina">
+    <header class="pub-header">
+      <div class="pub-contenedor pub-header-inner">
+        <a href="#inicio-publico" class="pub-marca" aria-label="Policlínica Rivera - Inicio">
+          <img src="/assets/logo-rivera.svg" alt="Logotipo Policlínica Rivera" class="pub-logo" width="46" height="46">
+          <div class="pub-marca-texto">
+            <span class="pub-marca-nombre" id="pub-header-nombre">POLICLÍNICA RIVERA</span>
+            <span class="pub-marca-sub" id="pub-header-sub">Centro Médico Integral · Cochabamba</span>
+          </div>
+        </a>
+
+        <nav class="pub-nav" aria-label="Navegación institucional">
+          <a href="#sobre-nosotros">Nosotros</a>
+          <a href="#especialidades">Especialidades</a>
+          <a href="#horarios">Horarios</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="pub-header-acciones">
+          <button id="btn-menu-publico" type="button" class="pub-btn-menu-movil" aria-expanded="false" aria-controls="pub-nav-movil" aria-label="Abrir menú de navegación">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+          </button>
+          <button id="btn-abrir-login" type="button" class="pub-btn-login">
+            <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M12.65 10A5.99 5.99 0 0 0 7 6a6 6 0 0 0 0 12 5.99 5.99 0 0 0 5.65-4H17v4h4v-4h2v-4H12.65zM7 14a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
+            <span>Login</span>
+          </button>
+        </div>
+      </div>
+      <nav id="pub-nav-movil" class="pub-nav-movil" aria-label="Navegación móvil" hidden>
+        <a href="#sobre-nosotros">Nosotros</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#horarios">Horarios por profesional</a>
+        <a href="#contacto">Contacto y sucursales</a>
+      </nav>
+    </header>
+
+    <main id="inicio-publico">
+      <section class="pub-hero" aria-labelledby="pub-hero-titulo">
+        <div class="pub-hero-media">
+          <img id="pub-hero-img" src="/assets/portada-clinica.jpg" alt="Instalaciones de Policlínica Rivera - Centro Médico Integral en Cochabamba">
+          <div class="pub-hero-scrim" aria-hidden="true"></div>
+        </div>
+        <div class="pub-contenedor pub-hero-contenido">
+          <div class="pub-hero-caja">
+            <span class="pub-hero-etiqueta">Atención médica y estética profesional</span>
+            <h1 id="pub-hero-titulo">POLICLÍNICA RIVERA</h1>
+            <p id="pub-hero-subtitulo" class="pub-hero-subtitulo">Centro Médico Integral - Cochabamba</p>
+            <p id="pub-hero-desc" class="pub-hero-desc">
+              Atención médica integral con profesionales capacitados, horarios organizados y un trato cercano orientado a su salud y bienestar.
+            </p>
+            <div class="pub-hero-botones">
+              <a href="#especialidades" class="pub-btn-hero-primario">Ver especialidades</a>
+              <a href="#horarios" class="pub-btn-hero-secundario">Horarios de atención</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pub-tarjetas-resumen" aria-label="Información general de la policlínica">
+        <div class="pub-contenedor pub-grid-3">
+          <article id="sobre-nosotros" class="pub-card-info">
+            <div class="pub-card-num">1. Sobre nosotros</div>
+            <p id="pub-sobre-texto" class="pub-texto-institucional"></p>
+            <div class="pub-subbloque-info">
+              <h3>Nuestra misión</h3>
+              <p id="pub-mision-texto"></p>
+            </div>
+            <div class="pub-subbloque-info">
+              <h3>Enfoque de atención</h3>
+              <p id="pub-enfoque-texto"></p>
+            </div>
+            <ul class="pub-lista-valores">
+              <li>Atención personalizada y humana</li>
+              <li>Coordinación entre especialidades médicas</li>
+              <li>Compromiso con la salud y el bienestar</li>
+            </ul>
+          </article>
+
+          <article class="pub-card-info">
+            <div class="pub-card-num">2. Especialidades y áreas de atención</div>
+            <p class="pub-card-intro">Consulte las especialidades habilitadas actualmente en nuestro centro:</p>
+            <div id="pub-resumen-especialidades" class="pub-resumen-esp-lista">
+              <p class="pub-cargando">Cargando especialidades…</p>
+            </div>
+            <a href="#especialidades" class="pub-link-ver-mas">Explorar todas las especialidades y servicios &rarr;</a>
+          </article>
+
+          <article class="pub-card-info">
+            <div class="pub-card-num">3. Información de contacto</div>
+            <div id="pub-resumen-contacto" class="pub-contacto-lista">
+              <p class="pub-cargando">Cargando información de contacto…</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="especialidades" class="pub-seccion">
+        <div class="pub-contenedor">
+          <div class="pub-seccion-cabecera">
+            <span class="pub-eyebrow">Áreas médicas activas</span>
+            <h2>Especialidades y Servicios</h2>
+            <p>Seleccione una especialidad para conocer sus servicios principales, profesionales disponibles y horarios de atención.</p>
+          </div>
+          <div id="pub-grid-especialidades" class="pub-grid-especialidades">
+            <p class="pub-cargando">Cargando especialidades…</p>
+          </div>
+          <div id="pub-detalle-especialidad" class="pub-detalle-especialidad" hidden></div>
+        </div>
+      </section>
+
+      <section id="horarios" class="pub-seccion pub-seccion-suave">
+        <div class="pub-contenedor">
+          <div class="pub-seccion-cabecera">
+            <span class="pub-eyebrow">Agenda institucional actualizada</span>
+            <h2>Horarios de Atención por Profesional</h2>
+            <p>Consulte los días, horarios y sucursal correspondiente de cada profesional activo en nuestra policlínica.</p>
+          </div>
+
+          <div class="pub-filtros-horarios" role="search" aria-label="Filtrar horarios por sucursal, especialidad o profesional">
+            <label class="pub-filtro-campo">
+              <span>Sucursal</span>
+              <select id="pub-filtro-sucursal">
+                <option value="">Todas las sucursales</option>
+              </select>
+            </label>
+            <label class="pub-filtro-campo">
+              <span>Especialidad</span>
+              <select id="pub-filtro-especialidad">
+                <option value="">Todas las especialidades</option>
+              </select>
+            </label>
+            <label class="pub-filtro-campo pub-filtro-busqueda">
+              <span>Buscar profesional</span>
+              <input id="pub-filtro-busqueda" type="search" placeholder="Nombre del profesional…">
+            </label>
+            <button id="pub-btn-limpiar-filtros" type="button" class="pub-btn-limpiar">Limpiar</button>
+          </div>
+
+          <p id="pub-horarios-estado" class="pub-estado-filtro" aria-live="polite"></p>
+          <div id="pub-grid-horarios" class="pub-grid-horarios">
+            <p class="pub-cargando">Cargando horarios…</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="pub-seccion">
+        <div class="pub-contenedor">
+          <div class="pub-seccion-cabecera">
+            <span class="pub-eyebrow">Ubicación y canales</span>
+            <h2>Sucursales y Contacto</h2>
+            <p>Información institucional actualizada de nuestras sedes y medios de comunicación.</p>
+          </div>
+          <div id="pub-grid-contacto" class="pub-grid-contacto"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pub-footer">
+      <div class="pub-contenedor pub-footer-grid">
+        <div class="pub-footer-marca">
+          <div class="pub-footer-marca-top">
+            <img src="/assets/logo-rivera.svg" alt="Policlínica Rivera" width="40" height="40">
+            <div>
+              <strong id="pub-footer-nombre">Policlínica Rivera</strong>
+              <span>Centro Médico Integral · Cochabamba</span>
+            </div>
+          </div>
+          <p id="pub-footer-desc">Atención médica integral con profesionales especializados y trato cercano.</p>
+        </div>
+        <div class="pub-footer-col">
+          <h4>Sucursales y dirección</h4>
+          <div id="pub-footer-direcciones"></div>
+        </div>
+        <div class="pub-footer-col">
+          <h4>Contacto y horarios</h4>
+          <div id="pub-footer-contacto"></div>
+        </div>
+      </div>
+      <div class="pub-footer-bottom">
+        <div class="pub-contenedor pub-footer-bottom-inner">
+          <span id="pub-footer-copy">&copy; <span id="pub-anio"></span> Policlínica Rivera · Centro Médico Integral · Cochabamba, Bolivia. Todos los derechos reservados.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="vista-login" class="modal-login" role="dialog" aria-modal="true" aria-labelledby="titulo-acceso" hidden>
+    <div class="modal-login-backdrop" data-cerrar-login="1"></div>
+    <section class="tarjeta-acceso modal-login-card">
+      <button id="btn-cerrar-login" type="button" class="modal-login-cerrar" aria-label="Cerrar formulario de inicio de sesión">&times;</button>
+      <div class="marca-acceso">
+        <img src="/assets/logo-rivera.svg" alt="Policlínica Rivera" class="modal-login-logo" width="54" height="54">
+        <h2 id="titulo-acceso">Iniciar sesión</h2>
+        <p>Policlínica Rivera · Cochabamba</p>
+      </div>
+      <form id="formulario-acceso" novalidate>
+        <label for="nombre-usuario">Usuario
+          <input id="nombre-usuario" name="nombre_usuario" type="text" autocomplete="username" required maxlength="50" placeholder="Ingrese su usuario">
+        </label>
+        <label for="contrasena">Contraseña
+          <div class="campo-contrasena">
+            <input id="contrasena" name="contrasena" type="password" autocomplete="current-password" required placeholder="Ingrese su contraseña">
+            <button id="btn-ver-contrasena" type="button" class="btn-ver-contrasena" aria-label="Mostrar u ocultar contraseña" aria-pressed="false">Mostrar</button>
+          </div>
+        </label>
+        <button type="submit" class="btn-ingresar">Ingresar</button>
+        <p id="mensaje-acceso" class="mensaje" role="alert" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+
+  <div id="aplicacion" hidden>
+    <header class="encabezado">
+      <button id="btn-menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <div class="marca-principal">
+        <h1>Policlínica Rivera</h1>
+        <p>Cochabamba</p>
+      </div>
+      <div class="sesion-actual">
+        <span id="usuario-conectado"></span>
+        <small id="rol-conectado"></small>
+        <small id="especialidad-conectada" hidden></small>
+        <button id="btn-salir" class="boton-salida" type="button">Cerrar sesión</button>
+      </div>
+    </header>
+
+    <div class="contenedor">
+      <nav class="menu" id="menu" aria-label="Módulos del sistema">
+        <ul id="lista-menu"></ul>
+      </nav>
+
+      <main id="contenido-principal" class="principal" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <script src="/vendor/chart.umd.min.js"></script>
+  <script src="publico.js"></script>
+  <script src="scrip.js"></script>
+  <script src="modulos_clinicos.js"></script>
+  <script src="reportes.js"></script>
+</body>
+</html>

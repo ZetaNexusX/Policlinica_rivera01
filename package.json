@@ -1,0 +1,27 @@
+{
+  "name": "policlinica-rivera",
+  "version": "1.0.0",
+  "description": "Sistema sencillo para la Policlínica Rivera",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "demo:seed": "node backend/scripts/demoData.js seed",
+    "demo:clean": "node backend/scripts/demoData.js clean",
+    "demo:status": "node backend/scripts/demoData.js status"
+  },
+  "dependencies": {
+    "chart.js": "^4.6.2",
+    "chartjs-node-canvas": "^5.0.0",
+    "cors": "^2.8.6",
+    "dayjs": "^1.11.23",
+    "dotenv": "^16.4.7",
+    "express": "^4.22.3",
+    "mysql2": "^3.24.4",
+    "pdfkit": "^0.21.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

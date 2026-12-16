@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logotipo Policlínica Rivera">
+  <defs>
+    <linearGradient id="riveraGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d5c63"/>
+      <stop offset="100%" stop-color="#0f444a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="29" fill="#ffffff" stroke="url(#riveraGrad)" stroke-width="3.2"/>
+  <path d="M32 10C44.15 10 54 19.85 54 32" fill="none" stroke="#2c8c94" stroke-width="1.8" stroke-linecap="round" opacity="0.55"/>
+  <path d="M18 22.5C18 19.5 20.5 17 23.5 17H40.5C43.5 17 46 19.5 46 22.5V35.2C46 43.2 39.2 48.8 32 51.4C24.8 48.8 18 43.2 18 35.2V22.5Z" fill="url(#riveraGrad)"/>
+  <path d="M29.2 24.5H34.8V30.2H40.5V35.8H34.8V41.5H29.2V35.8H23.5V30.2H29.2V24.5Z" fill="#ffffff"/>
+</svg>
